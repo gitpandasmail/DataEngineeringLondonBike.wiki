@@ -1,9 +1,17 @@
 Welcome to the DataEngineeringLondonBike wiki!
 
+Course page: https://courses.cs.ut.ee/2025/dataeng/fall/Main/HomePage
+Course Github: https://github.com/DataSystemsGroupUT/data_engineering_2025/tree/main/02_Star_Schema
+
 # Project 1 
 Requirements: https://moodle.ut.ee/pluginfile.php/3095599/mod_resource/content/1/project1.pdf
 
 Report docs: https://docs.google.com/document/d/1eujnO7zWUARFL6BQjI5MnrJZFhHZS0ObkKXIUPz2aNw/edit?tab=t.0
+
+Draw.io Data Archidecture: https://drive.google.com/file/d/1bjQFpJnplmVAHCF6gLmeU-BfdSLw89w1/view?usp=sharing
+
+Draw.io Data Model: https://drive.google.com/file/d/1JsDR_JrPfzpofrKGYiUwdM-q0NvDs0VA/view?usp=sharing
+
 
 Weather data org: https://www.wunderground.com/weather/gb/london/ILONDO857
 

@@ -12,10 +12,7 @@ Draw.io Data Archidecture: https://drive.google.com/file/d/1bjQFpJnplmVAHCF6gLme
 
 Draw.io Data Model: https://drive.google.com/file/d/1JsDR_JrPfzpofrKGYiUwdM-q0NvDs0VA/view?usp=sharing
 
-
-Weather data org: https://www.wunderground.com/weather/gb/london/ILONDO857
-
-Weather data spreadsheet: https://docs.google.com/spreadsheets/d/1_CpwPx-0lvCJ4Yo6TnMcUqw2IGagFZwO/edit?usp=sharing&ouid=107095471175241787350&rtpof=true&sd=true
+Weather data : https://catalogue.ceda.ac.uk/uuid/99173f6a802147aeba430d96d2bb3099/
 
 This is the one we use:
 Bikes data1: https://www.kaggle.com/datasets/kalacheva/london-bike-share-usage-dataset

@@ -22,9 +22,11 @@ Bikes data2: https://cycling.data.tfl.gov.uk/?fbclid=IwZXh0bgNhZW0CMTAAYnJpZBExc
 
 
 
-
-
 # Project 2 
+Requirements: https://moodle.ut.ee/pluginfile.php/3095599/mod_resource/content/1/project1.pdf
+
+Report docs: https://docs.google.com/document/d/1eksatu7sNyam6Gs_J4LDoJRUSbpa71UiG1ivXOBrdxM/edit?usp=sharing
+
 # Project 3
 # Project poster
 # Project presentation

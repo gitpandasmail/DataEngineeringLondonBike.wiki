@@ -1,6 +1,7 @@
 Welcome to the DataEngineeringLondonBike wiki!
 
 Course page: https://courses.cs.ut.ee/2025/dataeng/fall/Main/HomePage
+
 Course Github: https://github.com/DataSystemsGroupUT/data_engineering_2025/tree/main/02_Star_Schema
 
 # Project 1 

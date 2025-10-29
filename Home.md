@@ -29,8 +29,11 @@ Requirements: https://moodle.ut.ee/pluginfile.php/3095599/mod_resource/content/1
 Report docs: https://docs.google.com/document/d/1eksatu7sNyam6Gs_J4LDoJRUSbpa71UiG1ivXOBrdxM/edit?usp=sharing
 
 Weathe data documentation: https://zenodo.org/records/7357335
+
 Mapping for weather codes: https://artefacts.ceda.ac.uk/badc_datadocs/surface/code.html
+
 Height of lowest clouds: https://www.nodc.noaa.gov/archive/arc0001/0001334/1.1/data/0-data/html/wmo-code/WMO1600.HTM
+
 
 # Project 3
 # Project poster

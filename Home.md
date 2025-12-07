@@ -24,7 +24,7 @@ Bikes data2: https://cycling.data.tfl.gov.uk/?fbclid=IwZXh0bgNhZW0CMTAAYnJpZBExc
 
 
 # Project 2 
-Requirements: https://moodle.ut.ee/pluginfile.php/3095599/mod_resource/content/1/project1.pdf
+Requirements: https://moodle.ut.ee/pluginfile.php/3131912/mod_resource/content/1/project2.pdf
 
 Report docs: https://docs.google.com/document/d/1eksatu7sNyam6Gs_J4LDoJRUSbpa71UiG1ivXOBrdxM/edit?usp=sharing
 
@@ -36,6 +36,15 @@ Height of lowest clouds: https://www.nodc.noaa.gov/archive/arc0001/0001334/1.1/d
 
 
 # Project 3
+Requirements: https://moodle.ut.ee/pluginfile.php/3154080/mod_resource/content/1/project3.pdf
+
+Report docs: https://docs.google.com/document/d/1zA-242rWYbm6oYgkv_DG7WSBsH5bwTU0vwPlOR8Mvcs/edit?usp=sharing
+
 # Project poster
-# Project presentation
+Requirements: https://moodle.ut.ee/mod/assign/view.php?id=1342960
+
+Poster: https://www.canva.com/design/DAG6b_CAGHM/CWaaKHvQXuCP4DIcZiuiHA/edit?utm_content=DAG6b_CAGHM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+
+Data analysis: https://docs.google.com/spreadsheets/d/1kuKp1r67FV3AteIaGCuce0nqoYgxCFCL7Blyk4hygBQ/edit?usp=sharing
+
 
